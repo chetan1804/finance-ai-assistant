@@ -1,0 +1,33 @@
+{
+  "today": "2026-08-15",
+  "cases": [
+    {"messages": ["How much did I spend in July 2026?"], "expected": {"intent": "expense", "category": null, "start_date": "2026-07-01", "end_date": "2026-07-31"}},
+    {"messages": ["How much did I spend from 1 July 2026 to 31 July 2026?"], "expected": {"intent": "expense", "category": null, "start_date": "2026-07-01", "end_date": "2026-07-31"}},
+    {"messages": ["What was my income between 1 July 2026 and 31 July 2026?"], "expected": {"intent": "income", "category": null, "start_date": "2026-07-01", "end_date": "2026-07-31"}},
+    {"messages": ["How much did I spend on food in June 2026?"], "expected": {"intent": "category_expense", "category": "food", "start_date": "2026-06-01", "end_date": "2026-06-30"}},
+    {"messages": ["How much did I save in July 2026?"], "expected": {"intent": "balance", "category": null, "start_date": "2026-07-01", "end_date": "2026-07-31"}},
+    {"messages": ["How much did I spend this month?"], "expected": {"intent": "expense", "category": null, "start_date": "2026-08-01", "end_date": "2026-08-31"}},
+    {"messages": ["How much did I spend last month?"], "expected": {"intent": "expense", "category": null, "start_date": "2026-07-01", "end_date": "2026-07-31"}},
+    {"messages": ["How much did I earn last month?"], "expected": {"intent": "income", "category": null, "start_date": "2026-07-01", "end_date": "2026-07-31"}},
+    {"messages": ["How much did I save this year?"], "expected": {"intent": "balance", "category": null, "start_date": "2026-01-01", "end_date": "2026-12-31"}},
+    {"messages": ["How much did I spend on rent last month?"], "expected": {"intent": "category_expense", "category": "rent", "start_date": "2026-07-01", "end_date": "2026-07-31"}},
+    {"messages": ["How much did I spend on groceries in May 2026?"], "expected": {"intent": "category_expense", "category": "groceries", "start_date": "2026-05-01", "end_date": "2026-05-31"}},
+    {"messages": ["How much did I spend on transport this month?"], "expected": {"intent": "category_expense", "category": "transport", "start_date": "2026-08-01", "end_date": "2026-08-31"}},
+    {"messages": ["How much EMI did I pay this year?"], "expected": {"intent": "loan_emi", "category": null, "start_date": "2026-01-01", "end_date": "2026-12-31"}},
+    {"messages": ["How much EMI did I pay on my car loan in July 2026?"], "expected": {"intent": "loan_emi", "category": "car", "start_date": "2026-07-01", "end_date": "2026-07-31"}},
+    {"messages": ["How much have I invested so far?"], "expected": {"intent": "investment", "category": null, "start_date": null, "end_date": null}},
+    {"messages": ["How much did I spend?"], "expected": {"intent": "expense", "category": null, "start_date": null, "end_date": null}},
+    {"messages": ["What was my income in 2025?"], "expected": {"intent": "income", "category": null, "start_date": "2025-01-01", "end_date": "2025-12-31"}},
+    {"messages": ["What is an EMI?"], "expected": {"intent": "help", "category": null, "start_date": null, "end_date": null}},
+    {"messages": ["How do I import a CSV file?"], "expected": {"intent": "help", "category": null, "start_date": null, "end_date": null}},
+    {"messages": ["What is a SIP?"], "expected": {"intent": "help", "category": null, "start_date": null, "end_date": null}},
+    {"messages": ["How much did I spend in July 2026?", "How much of that was on food?"], "expected": {"intent": "category_expense", "category": "food", "start_date": "2026-07-01", "end_date": "2026-07-31"}},
+    {"messages": ["How much did I spend in July 2026?", "And in June?"], "expected": {"intent": "expense", "category": null, "start_date": "2026-06-01", "end_date": "2026-06-30"}},
+    {"messages": ["How much did I spend last week?"], "expected": {"intent": "expense", "category": null, "start_date": "2026-08-03", "end_date": "2026-08-09"}},
+    {"messages": ["Spent much on eating out recently?"], "expected": {"intent": "category_expense", "category": "dining", "start_date": null, "end_date": null}},
+    {"messages": ["Total outgoings for Q2 2026?"], "expected": {"intent": "expense", "category": null, "start_date": "2026-04-01", "end_date": "2026-06-30"}},
+    {"messages": ["Will the stock market rise tomorrow?"], "expected": {"intent": "unknown", "category": null, "start_date": null, "end_date": null}},
+    {"messages": ["Should I buy gold now?"], "expected": {"intent": "unknown", "category": null, "start_date": null, "end_date": null}},
+    {"messages": ["How much did I spend on my cat in July 2026?"], "expected": {"intent": "category_expense", "category": "cat", "start_date": "2026-07-01", "end_date": "2026-07-31"}}
+  ]
+}

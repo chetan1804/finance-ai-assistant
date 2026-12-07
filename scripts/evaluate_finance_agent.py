@@ -27,6 +27,11 @@ def parse_args():
         action="store_true",
         help="Call the configured LLM to evaluate routing and responses.",
     )
+    parser.add_argument(
+        "--bypass-router",
+        action="store_true",
+        help="Send every live case to the LLM to score the model itself.",
+    )
     parser.add_argument("--output", type=Path)
     parser.add_argument(
         "--min-score",
@@ -150,6 +155,10 @@ def print_report(report):
 def main():
     args = parse_args()
     cases = load_evaluation_cases(args.cases)
+    if args.bypass_router:
+        from src.agents import finance_agent
+
+        finance_agent.route = lambda *_args, **_kwargs: None
 
     with tempfile.TemporaryDirectory(prefix="finance-agent-eval-") as temp_dir:
         service, user_id = create_evaluation_service(

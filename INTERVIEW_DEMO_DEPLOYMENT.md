@@ -73,6 +73,12 @@ an interview screenshot.
    - `FINANCE_REDIS_URL`
    - `FINANCE_ALLOWED_HOSTS`
 
+Leave `FINANCE_LLM_MODEL` unset: the default, `openai/gpt-oss-120b`, is a
+Groq production model available on the free API tier. Do not set the retired
+`llama-3.3-70b-versatile`; Groq returns 404 for it. Groq's free tier has
+request-per-minute and per-day limits; the deterministic router answers most
+finance questions without a provider call, which keeps a demo well inside them.
+
 `FINANCE_ALLOWED_HOSTS` is the final Render hostname without a scheme or path.
 For the default service name it is:
 
@@ -117,7 +123,10 @@ interviewer or create a fresh profile during the demonstration.
 - Open the live URL at least two minutes before the call so the free web service
   has time to wake.
 - Confirm `/ready` reports PostgreSQL, checkpoints, and rate limiting as ready.
-- Test login and one AI question.
+- Test login and one AI question that uses the LLM (a follow-up such as
+  "And the month before that?") and one help question ("What is a SIP?").
+- Optional: confirm the model works with your key from a laptop:
+  `python -m scripts.evaluate_finance_agent --live --min-score 0.9`.
 - Keep screenshots or a short screen recording as a fallback.
 - Keep the local Docker version available if the interview network is unstable.
 

@@ -119,4 +119,7 @@ class Observability:
             )
 
     def metrics_payload(self):
-        return generate_latest(self.registry), CONTENT_TYPE_LATEST
+        from src.llm import telemetry
+
+        payload = generate_latest(self.registry) + generate_latest(telemetry.registry)
+        return payload, CONTENT_TYPE_LATEST

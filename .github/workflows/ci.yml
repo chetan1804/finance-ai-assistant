@@ -75,6 +75,8 @@ jobs:
       - run: python -m pytest -q
       - name: Enforce offline AI reliability gate
         run: python -m scripts.evaluate_finance_agent --min-score 1.0
+      - name: Enforce AI pipeline gates (router, guardrail, retrieval, cost)
+        run: python -m scripts.evaluate_ai_pipeline --output artifacts/ai-pipeline.json
       - run: node --check src/ui/static/app.js
 
   container:
