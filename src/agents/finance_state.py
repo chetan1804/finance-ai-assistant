@@ -27,4 +27,6 @@ class FinanceState(TypedDict, total=False):
 
     finance_result: Optional[object]
 
+    knowledge: Optional[dict]
+
     preferences: Optional[dict]

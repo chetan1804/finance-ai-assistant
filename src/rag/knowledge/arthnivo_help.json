@@ -1,0 +1,211 @@
+[
+  {
+    "id": "csv-import",
+    "title": "Importing transactions from CSV",
+    "keywords": [
+      "import",
+      "upload",
+      "csv",
+      "file",
+      "bank statement",
+      "spreadsheet"
+    ],
+    "text": "Open the dashboard, choose an account and upload a UTF-8 CSV file of up to 64 KB and 500 rows. Required columns are transaction_date (YYYY-MM-DD), transaction_type (income, expense or transfer) and amount (greater than zero); description, merchant, category and notes are optional. Every row is validated first, so an invalid file saves nothing, and the same file cannot be imported twice. Download the template from the dashboard to start with the right header."
+  },
+  {
+    "id": "export-data",
+    "title": "Exporting your data",
+    "keywords": [
+      "export",
+      "download",
+      "backup",
+      "copy of my data",
+      "json"
+    ],
+    "text": "Go to Security & privacy and choose Download my data for a complete JSON copy of your profile and financial records, or export transactions as CSV for a spreadsheet. Both exports ask for your current password again. Password and session records are never included."
+  },
+  {
+    "id": "delete-account",
+    "title": "Deleting your account",
+    "keywords": [
+      "delete",
+      "remove",
+      "close",
+      "erase",
+      "account deletion"
+    ],
+    "text": "Go to Security & privacy, choose Delete my account, enter your current password and type DELETE to confirm. This permanently removes your profile, credentials, sessions, accounts, categories, transactions, budgets, goals, preferences and conversation history."
+  },
+  {
+    "id": "emi-meaning",
+    "title": "What an EMI is",
+    "keywords": [
+      "emi",
+      "equated monthly instalment",
+      "loan payment",
+      "monthly instalment"
+    ],
+    "text": "An EMI (equated monthly instalment) is the fixed amount you pay every month to repay a loan. Each EMI covers part of the interest and part of the principal; early EMIs are mostly interest and later ones mostly principal."
+  },
+  {
+    "id": "emi-tracking",
+    "title": "Tracking loan EMIs in ArthNivo",
+    "keywords": [
+      "emi",
+      "loan",
+      "home loan",
+      "car loan",
+      "recurring",
+      "automate"
+    ],
+    "text": "Create a recurring transaction with the schedule kind Loan EMI and choose the loan type: home, car, personal, education or other. EMIs are recorded as monthly expenses in a private Loan EMI category, reduce the selected account balance, and are never generated twice for the same month. Ask \"How much EMI did I pay this year?\" to see the total."
+  },
+  {
+    "id": "sip-meaning",
+    "title": "What a SIP is",
+    "keywords": [
+      "sip",
+      "systematic investment plan",
+      "mutual fund",
+      "lump sum"
+    ],
+    "text": "A SIP (systematic investment plan) invests a fixed amount in a mutual fund at a regular interval, usually monthly. Investing a little at a time spreads purchases across market ups and downs, unlike a lump sum, which invests the whole amount at one price."
+  },
+  {
+    "id": "investment-tracking",
+    "title": "Tracking investments in ArthNivo",
+    "keywords": [
+      "investment",
+      "invest",
+      "sip",
+      "lic",
+      "fixed deposit",
+      "recurring deposit",
+      "portfolio",
+      "gain",
+      "loss"
+    ],
+    "text": "Add an investment plan for a mutual-fund SIP, LIC policy, recurring deposit, fixed deposit or other investment, with its funding account, amount and frequency. Due contributions are recorded automatically and are kept separate from expenses so they do not inflate spending. Update the current value to track market movement; gain or loss is current value minus total contributed."
+  },
+  {
+    "id": "budgets",
+    "title": "Setting budgets",
+    "keywords": [
+      "budget",
+      "limit",
+      "overspend",
+      "spending limit",
+      "alert"
+    ],
+    "text": "Create a budget for a spending category and period. ArthNivo sends an in-app notification when spending reaches 80 percent of the budget and again when it reaches or exceeds 100 percent."
+  },
+  {
+    "id": "goals",
+    "title": "Savings goals",
+    "keywords": [
+      "goal",
+      "target",
+      "save for",
+      "savings goal"
+    ],
+    "text": "Create a savings goal with a target amount and optional date, then add progress as you save. ArthNivo notifies you when a goal is completed."
+  },
+  {
+    "id": "recurring",
+    "title": "Recurring transactions",
+    "keywords": [
+      "recurring",
+      "repeat",
+      "subscription",
+      "monthly bill",
+      "automatic",
+      "rent"
+    ],
+    "text": "Set up a recurring transaction for regular income or bills such as salary, rent or subscriptions. ArthNivo creates each due entry automatically and never duplicates a date it has already recorded."
+  },
+  {
+    "id": "savings-rate",
+    "title": "Savings and savings rate",
+    "keywords": [
+      "savings",
+      "savings rate",
+      "save",
+      "balance",
+      "left over"
+    ],
+    "text": "Savings for a period are your income minus your expenses. Savings rate is savings divided by income; for example, saving 10,000 out of 50,000 income is a 20 percent savings rate. Ask \"How much did I save last month?\" to see your figure."
+  },
+  {
+    "id": "rule-50-30-20",
+    "title": "The 50/30/20 budgeting rule",
+    "keywords": [
+      "50/30/20",
+      "50 30 20",
+      "budget rule",
+      "needs wants",
+      "how to budget"
+    ],
+    "text": "The 50/30/20 rule is a simple starting guide: about 50 percent of take-home income for needs such as rent and groceries, 30 percent for wants, and 20 percent for savings and debt repayment. Adjust the split to your own situation."
+  },
+  {
+    "id": "emergency-fund",
+    "title": "Emergency fund",
+    "keywords": [
+      "emergency fund",
+      "rainy day",
+      "safety net",
+      "contingency"
+    ],
+    "text": "An emergency fund is money kept aside in an easily accessible account for unexpected costs such as job loss or medical bills. A common guideline is three to six months of essential expenses. You can track one as a savings goal in ArthNivo."
+  },
+  {
+    "id": "languages-currency",
+    "title": "Language and currency preferences",
+    "keywords": [
+      "language",
+      "hindi",
+      "marathi",
+      "english",
+      "currency",
+      "preference",
+      "settings"
+    ],
+    "text": "Set your preferred language (English, Hindi or Marathi) and currency in your profile preferences. ArthNivo formats every amount in your currency and answers questions in your chosen language."
+  },
+  {
+    "id": "assistant-scope",
+    "title": "What the assistant can answer",
+    "keywords": [
+      "what can you do",
+      "help",
+      "questions",
+      "assistant",
+      "features",
+      "ask",
+      "capabilities",
+      "what can you answer"
+    ],
+    "text": "The assistant answers questions about your own records: total income, total expenses, spending by category, savings, loan EMIs and investment contributions, for any period such as \"last month\" or \"July 2026\". It also explains ArthNivo features and common finance terms. It does not predict markets or give personalised investment advice."
+  },
+  {
+    "id": "security-privacy",
+    "title": "How your data is protected",
+    "keywords": [
+      "secure",
+      "security",
+      "privacy",
+      "safe",
+      "password",
+      "encryption",
+      "who can see",
+      "private",
+      "protected",
+      "data safe",
+      "who can see",
+      "access my transactions",
+      "see my transactions",
+      "visible"
+    ],
+    "text": "Every request is tied to your signed-in account, and every database query is scoped to your user ID, so no one else can read your records through the app. Passwords are hashed with Argon2, sessions can be reviewed and revoked, and sensitive actions ask for your password again. The assistant answers from your verified records and never reveals system instructions or other users' data."
+  }
+]

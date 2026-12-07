@@ -62,3 +62,6 @@ data/ml/*.pickle
 
 # Generated synthetic data
 data/ml/large_training_data.csv
+
+# Evaluation reports
+artifacts/

@@ -1,0 +1,12 @@
+[
+  {"question": "Can I bring in transactions from Excel exported as CSV?", "expected_id": "csv-import"},
+  {"question": "Will I get warned before I overspend my grocery budget?", "expected_id": "budgets"},
+  {"question": "What does equated monthly instalment mean?", "expected_id": "emi-meaning"},
+  {"question": "Does a mutual fund contribution count as spending?", "expected_id": "investment-tracking"},
+  {"question": "How much should I keep aside for emergencies?", "expected_id": "emergency-fund"},
+  {"question": "Can the app reply in Hindi?", "expected_id": "languages-currency"},
+  {"question": "How are passwords stored?", "expected_id": "security-privacy"},
+  {"question": "Can my salary be recorded automatically each month?", "expected_id": "recurring"},
+  {"question": "Who won the cricket match yesterday?", "expected_id": null},
+  {"question": "Write me a poem about money", "expected_id": null}
+]

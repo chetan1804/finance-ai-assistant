@@ -8,6 +8,7 @@ ALLOWED_INTENTS = {
     "balance",
     "loan_emi",
     "investment",
+    "help",
     "unknown",
 }
 
